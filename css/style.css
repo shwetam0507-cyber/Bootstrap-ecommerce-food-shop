@@ -75,7 +75,7 @@ p{
     box-shadow: none;
  }
  .main{
-    background: url(../image/bg.jpg)no-repeat;
+    background: url(../image/bg.webp)no-repeat;
     background-size:cover;
     height: 100vh;
     min-width: 100%;
@@ -125,7 +125,7 @@ p{
     color: white;
 }
 .about{
-    background: url(../image/abut.jpg) no-repeat;
+    background: url(../image/abut.webp) no-repeat;
     background-size: cover;
     height: 90vh;
     width: 100%;
@@ -297,7 +297,7 @@ p{
 border: none;
 }
 .contact{
-   background:url(../image/contact.jpg)no-repeat;
+   background:url(../image/contact.webp)no-repeat;
    background-size:cover;
    width: 100%;
 }
